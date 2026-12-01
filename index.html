@@ -288,6 +288,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .partner p { z-index: 2; font-size: clamp(28px, 4vw, 64px); max-width: 22ch; margin-inline: auto; text-align: center }
 @media (max-width: 900px) { .floats { --w: 23vw; --x: 6%; --y: 9% } }
 @media (prefers-reduced-motion: reduce) { .float { transition: none } .floats:not(.in) .float { --s: 1; opacity: 1 } }
+/* Talent section shares the "We are your…" ground: white with the potter art as a faint watermark */
+.talent.light { background: #fff; overflow: hidden }
+.talent .partner-art { opacity: .08 }
+.talent > .wrap { position: relative; z-index: 1 }
 .partner.fired { background: #fff; color: var(--wine) }
 .partner.fired::before { display: none }
 .partner .partner-art { opacity: .08 }
@@ -374,6 +378,7 @@ footer img { width: clamp(131px, 14.0vw, 192px) }
 </section>
 
 <section class="talent light stack" id="talent" aria-labelledby="talent-title">
+  <div class="partner-art" aria-hidden="true"></div>
   <div class="wrap">
   <h2 class="title" id="talent-title">Talent</h2>
   <div class="carousel" aria-roledescription="carousel">
