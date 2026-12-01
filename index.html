@@ -198,14 +198,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .tbg { position: absolute; inset: -6%; background: var(--img) var(--pos, center) / cover no-repeat; filter: blur(1.6cqw) saturate(1.1); transform: scale(1.08); transition: transform 7s cubic-bezier(.2,.7,.2,1) }
 .tshade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(58,8,14,.92) 0%, rgba(58,8,14,.72) 46%, rgba(58,8,14,.28) 100%) }
 .tcard.flip .tshade { background: linear-gradient(270deg, rgba(58,8,14,.92) 0%, rgba(58,8,14,.72) 46%, rgba(58,8,14,.28) 100%) }
-.tframe { position: absolute; right: 8%; top: 10%; width: 46%; height: 80%; overflow: hidden; border: max(2px, .17cqw) solid #fff; box-shadow: 0 .8cqw 2.4cqw rgba(20,2,5,.4); color: #fff; text-decoration: none; display: block }
+.tframe { position: absolute; right: 8%; top: 10%; width: 44%; height: 80%; overflow: hidden; border: max(2px, .17cqw) solid #fff; box-shadow: 0 .8cqw 2.4cqw rgba(20,2,5,.4); color: #fff; text-decoration: none; display: block }
 .tcard.flip .tframe { right: auto; left: 8% }
 .tframe img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center); transform: scale(1.04); transition: transform 1.2s cubic-bezier(.2,.7,.2,1), filter .4s }
 .tframe:hover img, .tframe:focus-visible img { transform: scale(1.1); filter: brightness(.82) }
 .tvisit { position: absolute; left: 4.5%; bottom: 6%; font: 600 max(8px, 1cqw)/1 var(--sans); letter-spacing: .28em; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,.75); padding-bottom: .5cqw; opacity: 0; transform: translateY(.6cqw); transition: opacity .35s, transform .35s }
 .tframe:hover .tvisit, .tframe:focus-visible .tvisit { opacity: 1; transform: none }
-.tbox { position: absolute; left: 7%; top: 0; bottom: 0; height: fit-content; margin-block: auto; width: 38%; display: grid; gap: 1.5cqw; margin: 0 }
-.tcard.flip .tbox { left: auto; right: 7% }
+.tbox { position: absolute; left: 8%; top: 0; bottom: 0; height: fit-content; margin: auto 0; width: 36%; display: grid; gap: 1.5cqw }
+.tcard.flip .tbox { left: auto; right: 8% }
 .tnum { margin: 0; font: 600 max(9px, 1cqw)/1 var(--sans); letter-spacing: .3em; color: rgba(255,255,255,.75) }
 .tnum span { color: #fff }
 .tname { margin: 0; font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: 5.4cqw; line-height: .98; text-wrap: balance }
@@ -238,7 +238,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
   .carousel { aspect-ratio: 4 / 5.4 }
   .tframe, .tcard.flip .tframe { left: 9%; right: 9%; top: 6%; width: auto; height: 40% }
   .tshade, .tcard.flip .tshade { background: linear-gradient(180deg, rgba(58,8,14,.35) 0%, rgba(58,8,14,.8) 50%, rgba(58,8,14,.95) 100%) }
-  .tbox, .tcard.flip .tbox { left: 9%; right: 9%; width: auto; top: auto; bottom: 7%; margin-block: 0; gap: 3.2cqw }
+  .tbox, .tcard.flip .tbox { left: 9%; right: 9%; width: auto; top: 46%; bottom: 0; margin: auto 0; gap: 3.2cqw }
   .tname { font-size: 11cqw } .tnum, .troles, .tsoc, .tsite, .tvisit { font-size: 2.9cqw } .troles { padding-top: 3cqw }
   .tsoc a { width: 8cqw; height: 8cqw } .tsoc { gap: 2.4cqw }
   .tcard:not(.on) .tframe, .tcard.flip:not(.on) .tframe { clip-path: inset(0 0 100% 0) }
