@@ -1,7 +1,0 @@
-{
-  "name": "Ndori Management",
-  "description": "New York creator strategy and management partner, founded by Quinci King.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
-
