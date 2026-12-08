@@ -288,6 +288,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 /* Talent section shares the "We are your…" ground: white with the potter art as a faint watermark */
 .talent.light { background: #fff; overflow: hidden }
 .talent .partner-art { opacity: .08 }
+/* Client Features is the inverse of Clients: wine ground, the potter art as a faint white watermark */
+.press { position: relative; overflow: hidden }
+.press .partner-art { opacity: .1; filter: grayscale(1) invert(1); mix-blend-mode: screen }
+.press > .wrap { position: relative; z-index: 1 }
 .talent > .wrap { position: relative; z-index: 1 }
 .partner.fired { background: #fff; color: var(--wine) }
 .partner.fired::before { display: none }
@@ -392,6 +396,7 @@ footer .legal { max-width: 60ch; text-wrap: balance; margin: 4px 0 0; font-size:
 </section>
 
 <section class="press stack" id="press" aria-labelledby="press-title">
+  <div class="partner-art" aria-hidden="true"></div>
   <div class="wrap">
     <h2 class="title" id="press-title">Client Features</h2>
     <div class="fstage">
