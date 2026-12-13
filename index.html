@@ -336,6 +336,8 @@ footer .legal { max-width: 60ch; text-wrap: balance; margin: 4px 0 0; font-size:
 @media (max-width: 820px), (max-aspect-ratio: 4/5), (max-height: 600px) {
   .stack { position: relative; top: auto !important; opacity: 1 !important; transform: none !important; box-shadow: none; will-change: auto }
   .stack::after { display: none }
+  /* the landing card fills the whole screen */
+  .hero { min-height: 100vh; min-height: 100svh }
 }
 
 /* Phones: each process step is the potter above its copy, at full reading size */
