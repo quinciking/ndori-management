@@ -284,6 +284,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .float:hover { --s: 1.05; --tx: 0deg; --ty: 0deg }
 .partner p { z-index: 2; font-size: clamp(28px, 4vw, 64px); max-width: 22ch; margin-inline: auto; text-align: center }
 @media (max-width: 900px) { .floats { --w: 23vw; --x: 6%; --y: 9% } }
+/* phone held sideways: size the plates by the short edge so the pairs don't collide */
+@media (max-height: 500px) and (orientation: landscape) { .floats { --w: min(23vw, 26vh); --x: 8%; --y: 8% } }
 @media (prefers-reduced-motion: reduce) { .float { transition: none } .floats:not(.in) .float { --s: 1; opacity: 1 } }
 /* Talent section shares the "We are your…" ground: white with the potter art as a faint watermark */
 .talent.light { background: #fff; overflow: hidden }
@@ -302,6 +304,15 @@ footer img { width: clamp(131px, 14.0vw, 192px) }
 footer .legal { max-width: 60ch; text-wrap: balance; margin: 4px 0 0; font-size: 12px; line-height: 1.5; letter-spacing: .02em; opacity: .7 }
 
 @media (prefers-reduced-motion: reduce) { .spin, .track, .nav { animation: none; transition: none } }
+
+/* Touch screens: finger-sized hit areas without changing how anything looks */
+@media (max-width: 640px), (pointer: coarse) {
+  .talent-dots button, .fdots button, .fread, .tsite { position: relative }
+  .talent-dots button::after, .fdots button::after { content: ""; position: absolute; inset: -14px -7px }
+  .fread::after, .tsite::after { content: ""; position: absolute; inset: -14px -6px }
+  .arrow, .farrow { min-width: 40px }
+  .fbox .tag { line-height: 1.4 }
+}
 
 /* Narrow or portrait screens: the three steps stack as plain sections */
 @media (max-width: 820px), (max-aspect-ratio: 4/5) {
